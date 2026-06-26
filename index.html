@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Crystal Escape</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="hud">
+    <span>❤️ HP: <span id="hp">100</span></span>
+    <span>💎 Crystals: <span id="crystals">0</span></span>
+    <span>🏆 Score: <span id="score">0</span></span>
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<div id="gameOver" class="hidden">
+    <h1>GAME OVER</h1>
+    <button onclick="location.reload()">Play Again</button>
+</div>
+
+<div id="victory" class="hidden">
+    <h1>YOU WIN!</h1>
+    <button onclick="location.reload()">Play Again</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
